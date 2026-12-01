@@ -106,6 +106,8 @@ login-refresher/
 └── ref/             # 开发参考文档（KuGouMusicApi、EchoMusic 插件文档等）
 ```
 
+
+
 ## 版本历史
 
 | 版本 | 说明 |
@@ -120,3 +122,9 @@ login-refresher/
 ## 免责声明
 
 本插件仅供学习研究，刷新的登录状态仅用于本人账号在 EchoMusic 中的正常使用。请遵守当地法律法规与酷狗服务条款，勿用于商业或违法用途。音乐平台不易，请支持正版。
+
+## 致谢
+- GLM-5.3-Flash
+- [MakcRe/KuGouMusicApi](https://github.com/MakcRe/KuGouMusicApi)
+- [hoowhoami/EchoMusic](https://github.com/hoowhoami/EchoMusic)
+- [插件开发文档](https://echomusic.cc.cd/develop/plugin-dev/)
