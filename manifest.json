@@ -3,7 +3,7 @@
   "name": "登录保活助手",
   "version": "1.6.0",
   "description": "自动 + 手动双线刷新酷狗登录状态（/login/token），显示登录过期时间与剩余有效期，记录刷新历史。",
-  "author": "EchoMusic User",
+  "author": "AZLightXwX",
   "icon": "icon.svg",
   "main": "index.js",
   "style": "style.css",
